@@ -49,7 +49,7 @@ require (
 	github.com/pkg/errors v0.8.0 // indirect
 	github.com/rubenv/sql-migrate v0.0.0-20170330050058-38004e7a77f2
 	github.com/satori/go.uuid v1.1.1-0.20160927100844-b061729afc07
-	github.com/sirupsen/logrus v1.2.0 // indirect
+	github.com/sirupsen/logrus v1.8.3 // indirect
 	github.com/spf13/afero v0.0.0-20170109225320-72b31426848c // indirect
 	github.com/spf13/cast v0.0.0-20170128120931-d1139bab1c07 // indirect
 	github.com/spf13/cobra v0.0.0-20170130214531-35136c09d8da
